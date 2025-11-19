@@ -1,5 +1,3 @@
-# Excel-Bike-Sales-Project
-
 ## 🚴 Bike Sales Profitability & Segmentation Analysis (Excel)
 
 **A dynamic data analysis project focusing on customer segmentation and geographical profit trends within a global bicycle sales dataset, utilizing advanced Microsoft Excel Pivot Tables for detailed business intelligence.**
